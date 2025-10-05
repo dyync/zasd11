@@ -1,0 +1,23 @@
+name: trellis
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - pip
+  - cudatoolkit=11.8
+  - pytorch=2.0.1
+  - torchvision=0.15.2
+  - pytorch-cuda=11.8
+  - numpy
+  - scipy
+  - matplotlib
+  - opencv
+  - pillow
+  - tqdm
+  - ninja
+  - cmake
+  - gcc_linux-64
+  - gxx_linux-64

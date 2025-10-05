@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  trellis:
+    build: .
+    runtime: nvidia
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+    ports:
+      - "7860:7860"
+    volumes:
+      - ./data:/app/TRELLIS/data
+    stdin_open: true
+    tty: true
